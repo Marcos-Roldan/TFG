@@ -14,6 +14,12 @@ config/name="PlataformaPrecision"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+GestorJuego="*uid://c02uam0km8fj6"
+GestorEscena="*uid://bmvtc2mhyukfr"
+GestorAudio="*uid://dwvpystslw3xh"
+
 [display]
 
 window/size/viewport_width=640
