@@ -2,13 +2,15 @@
 
 [ext_resource type="PackedScene" uid="uid://et6cdukt7uoa" path="res://escenas/jugador/Jugador.tscn" id="1_w2hsa"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_5kouk"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hwves"]
+size = Vector2(600, 40)
 
 [node name="PruebaNivel" type="Node2D" unique_id=504654503]
 
 [node name="Suelo" type="StaticBody2D" parent="." unique_id=623628936]
+position = Vector2(320, 260)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Suelo" unique_id=639610630]
-shape = SubResource("RectangleShape2D_5kouk")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Suelo" unique_id=1845018644]
+shape = SubResource("RectangleShape2D_hwves")
 
 [node name="Jugador" parent="." unique_id=2040792993 instance=ExtResource("1_w2hsa")]
