@@ -1,7 +1,5 @@
 [gd_scene format=3 uid="uid://et6cdukt7uoa"]
 
-[ext_resource type="Script" uid="uid://c1u8rj3iryt6u" path="res://scripts/jugador/Jugador.gd" id="1_sn5in"]
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cswgi"]
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_sn5in"]
@@ -13,7 +11,6 @@ particle_flag_disable_z = true
 gravity = Vector3(0, 98, 0)
 
 [node name="Jugador" type="CharacterBody2D" unique_id=2040792993]
-script = ExtResource("1_sn5in")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1465510961]
 shape = SubResource("RectangleShape2D_cswgi")
