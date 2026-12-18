@@ -2,6 +2,8 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cswgi"]
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_w2hsa"]
+
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_sn5in"]
 particle_flag_disable_z = true
 gravity = Vector3(0, 98, 0)
@@ -16,6 +18,7 @@ gravity = Vector3(0, 98, 0)
 shape = SubResource("RectangleShape2D_cswgi")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1511667829]
+texture = SubResource("CompressedTexture2D_w2hsa")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=650886448]
 

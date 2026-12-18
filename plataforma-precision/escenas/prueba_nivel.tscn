@@ -14,3 +14,4 @@ position = Vector2(320, 260)
 shape = SubResource("RectangleShape2D_hwves")
 
 [node name="Jugador" parent="." unique_id=2040792993 instance=ExtResource("1_w2hsa")]
+position = Vector2(320, 200)
